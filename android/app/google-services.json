@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "846020831442",
+    "project_id": "rickcoins-960dd",
+    "storage_bucket": "rickcoins-960dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:846020831442:android:11f33994bad85692ce650b",
+        "android_client_info": {
+          "package_name": "com.example.rickcoins"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDb3w52c7ZuTppu-zxA4gA0Py9Xt4BPmJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
